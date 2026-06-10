@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Strategy Brief: CIO House View Fixed Income — June 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            padding: 60px 40px;
+            color: white;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+        
+        .byline {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .byline-info {
+            display: flex;
+            gap: 30px;
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+        
+        .byline-info span {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        
+        .byline-info strong {
+            font-weight: 600;
+        }
+        
+        .content {
+            padding: 50px 40px;
+        }
+        
+        .section {
+            margin-bottom: 45px;
+        }
+        
+        .section-title {
+            font-size: 1.6em;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+            font-weight: 700;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 10px;
+        }
+        
+        .section-subtitle {
+            font-size: 1.2em;
+            color: #2c5aa0;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 1em;
+        }
+        
+        .highlight-box {
+            background: #f0f4ff;
+            border-left: 4px solid #3b82f6;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 8px;
+            line-height: 1.9;
+        }
+        
+        .highlight-box strong {
+            color: #1e3a8a;
+            font-weight: 600;
+        }
+        
+        .content-pillar {
+            background: linear-gradient(135deg, #f0f4ff 0%, #e0e7ff 100%);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #c7d2fe;
+            margin-bottom: 20px;
+        }
+        
+        .content-pillar h4 {
+            color: #1e3a8a;
+            margin-bottom: 12px;
+            font-size: 1.1em;
+            font-weight: 700;
+        }
+        
+        .content-pillar p {
+            font-size: 0.95em;
+            margin-bottom: 10px;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #3b82f6;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .badge.segment {
+            background: #10b981;
+        }
+        
+        .badge.tone {
+            background: #f59e0b;
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+        
+        .table th {
+            background: #1e3a8a;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            border-bottom: 2px solid #3b82f6;
+        }
+        
+        .table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .table tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        .key-takeaways {
+            background: linear-gradient(135deg, #fff5e6 0%, #ffe6cc 100%);
+            border-left: 4px solid #f59e0b;
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+        
+        .key-takeaways h3 {
+            color: #92400e;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+            font-weight: 700;
+        }
+        
+        .key-takeaways ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .key-takeaways li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .key-takeaways li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #f59e0b;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        
+        .footer {
+            background: #f9fafb;
+            padding: 30px 40px;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.9em;
+            color: #6b7280;
+            text-align: center;
+        }
+        
+        .footer strong {
+            color: #374151;
+            font-weight: 600;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .byline {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+            
+            .header {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Content Strategy Brief</h1>
+            <p class="subtitle">CIO House View: Fixed Income Strategy — June 2026</p>
+            <div class="byline">
+                <div class="byline-info">
+                    <span><strong>Strategy Date</strong> 9 June 2026</span>
+                    <span><strong>Source</strong> Wong Wei Loon, Chief Investment Officer</span>
+                </div>
+                <span style="background: rgba(255, 255, 255, 0.2); padding: 8px 16px; border-radius: 20px; font-weight: 500;">INTERNAL REFERENCE</span>
+            </div>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            <!-- Overview -->
+            <div class="section">
+                <h2 class="section-title">Strategy Overview for Content Development</h2>
+                <div class="highlight-box">
+                    <p>The CIO has published a fixed income outlook recommending duration extension through allocation to Malaysian Government Securities and Sukuk (5–7Y tenor), with portfolio rotation away from USD short-duration credit. As Content Strategist, your objective is to translate this investment thesis into customer-facing content that drives awareness, engagement, and RM conversations across Wealth Banking and Premier customer segments. This brief outlines the messaging framework, audience segmentation, content pillars, and distribution strategy.</p>
+                </div>
+            </div>
+            
+            <!-- Messaging Framework -->
+            <div class="section">
+                <h2 class="section-title">Core Messaging Framework</h2>
+                
+                <p><strong>Primary Message:</strong> "A Rate Cut Environment Is Here—Extend Your Duration. Strengthen Your Fixed Income With Malaysian Government Securities and Sukuk."</p>
+                
+                <p><strong>Why This Message?</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Creates urgency (time-sensitive rate environment)</li>
+                    <li>Provides clear action (extend duration, build MGS/Sukuk exposure)</li>
+                    <li>Emphasizes local value proposition (MYR assets, Malaysian instruments)</li>
+                    <li>Positions Maybank as proactive advisor in changing market conditions</li>
+                </ul>
+                
+                <p><strong>Secondary Messages (by Audience):</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li><strong>Conservative/Wealth:</strong> "Capital preservation + income in a low-rate world"</li>
+                    <li><strong>Growth-minded:</strong> "Capital appreciation opportunity through duration extension"</li>
+                    <li><strong>Islamic Banking:</strong> "Sukuk—Shariah-compliant assets with growth potential"</li>
+                    <li><strong>Currency-conscious:</strong> "MYR strength provides returns beyond yield"</li>
+                </ul>
+            </div>
+            
+            <!-- Audience Segmentation -->
+            <div class="section">
+                <h2 class="section-title">Audience Segmentation & Content Approach</h2>
+                
+                <div class="content-pillar">
+                    <span class="badge segment">SEGMENT 1</span>
+                    <h4>Conservative Wealth Customers (Age 55+, Risk-Averse)</h4>
+                    <p><strong>Content Focus:</strong> Safety, predictability, capital preservation. Emphasize sovereign credit quality of MGS, zero counterparty risk, stable income streams.</p>
+                    <p><strong>Tone:</strong> Reassuring, professional, detailed on risk management. Minimize jargon.</p>
+                    <p><strong>Key Talking Points:</strong> "Government-backed security," "Proven yield," "Protect your wealth," "Expert guidance."</p>
+                    <p><strong>Distribution:</strong> In-app alerts, email, one-on-one RM conversations.</p>
+                </div>
+                
+                <div class="content-pillar">
+                    <span class="badge segment">SEGMENT 2</span>
+                    <h4>Growth-Focused Premier Customers (Age 35–55, Higher Risk Tolerance)</h4>
+                    <p><strong>Content Focus:</strong> Capital appreciation, total returns, market opportunities. Lead with "5–7Y duration offers best risk-reward asymmetry."</p>
+                    <p><strong>Tone:</strong> Dynamic, forward-looking, data-driven. Can use technical terms.</p>
+                    <p><strong>Key Talking Points:</strong> "Capital gains potential," "Optimal 5–7Y sweet spot," "Rotate from USD," "Tailwind from MYR strength."</p>
+                    <p><strong>Distribution:</strong> CRM dashboard, webinars, detailed articles, investment reports.</p>
+                </div>
+                
+                <div class="content-pillar">
+                    <span class="badge segment">SEGMENT 3</span>
+                    <h4>Islamic Finance Customers (All Ages, Sharia-Compliant)</h4>
+                    <p><strong>Content Focus:</strong> Sukuk benefits, ESG alignment, Sharia compliance, diversified investor base. Position as both compliant AND competitive return-generating.</p>
+                    <p><strong>Tone:</strong> Respectful of Islamic principles, emphasize ethical investing, asset-backed structures.</p>
+                    <p><strong>Key Talking Points:</strong> "Shariah-compliant growth," "Asset-backed security," "ESG leader," "Islamic investor demand."</p>
+                    <p><strong>Distribution:</strong> Islamic wealth channels, Sukuk fact sheets, specialized advisor outreach.</p>
+                </div>
+                
+                <div class="content-pillar">
+                    <span class="badge segment">SEGMENT 4</span>
+                    <h4>Currency-Conscious/International Customers (Multi-Currency Portfolio)</h4>
+                    <p><strong>Content Focus:</strong> MYR strength, diversification benefits, currency tailwinds. Explain how MYR positioning reduces hedging costs.</p>
+                    <p><strong>Tone:</strong> Globally-minded, sophisticated on FX dynamics.</p>
+                    <p><strong>Key Talking Points:</strong> "MYR appreciation tail," "Reduce hedging costs," "Diversify from USD," "Regional strength."</p>
+                    <p><strong>Distribution:</strong> International wealth channels, FX-focused content, RM outreach.</p>
+                </div>
+            </div>
+            
+            <!-- Content Pillars -->
+            <div class="section">
+                <h2 class="section-title">Content Pillars to Develop</h2>
+                
+                <div class="section-subtitle">Pillar 1: Market Context & Opportunity</div>
+                <p><strong>What to Communicate:</strong> Why now is the right time. Explain the rate cut environment, inflation moderation, central bank easing cycle. Make the case that June 2026 marks a transition point.</p>
+                <p><strong>Content Formats:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>1-minute CRM alert: "Rates are peaking—here's what it means for your portfolio"</li>
+                    <li>3-minute explainer video: "Understanding the rate cut cycle" (animated, simple)</li>
+                    <li>Detailed article: Full market context breakdown with charts</li>
+                </ul>
+                
+                <div class="section-subtitle">Pillar 2: Asset Class Benefits</div>
+                <p><strong>What to Communicate:</strong> Specific advantages of MGS, Sukuk, and MYR corporate bonds. Position each as distinct but complementary.</p>
+                <p><strong>Content Formats:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Fact sheets: One-page MGS benefits, Sukuk benefits, Corporate Bond benefits</li>
+                    <li>Comparison tables: MGS vs. other government bonds, Sukuk vs. conventional bonds</li>
+                    <li>Customer testimonials: "Why I chose MGS for my portfolio"</li>
+                </ul>
+                
+                <div class="section-subtitle">Pillar 3: Duration Extension Strategy</div>
+                <p><strong>What to Communicate:</strong> Why 5–7Y tenor is optimal. Explain asymmetric risk-return profile, carry, rolldown gains. Make the strategy feel intuitive, not complicated.</p>
+                <p><strong>Content Formats:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Interactive tool: "What would a 75 bps rate cut mean for your portfolio?"</li>
+                    <li>Infographic: "The 5–7Y Sweet Spot—Why Goldilocks Was Right"</li>
+                    <li>Advisor guide: Talking points for RM conversations</li>
+                </ul>
+                
+                <div class="section-subtitle">Pillar 4: Portfolio Rotation Mechanics</div>
+                <p><strong>What to Communicate:</strong> How to move from USD short-duration credit to MYR assets. Make it feel manageable, phased, low-friction. Address "why leave USD?" question directly.</p>
+                <p><strong>Content Formats:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Step-by-step guide: "Rotating your portfolio—A phased approach" (3-phase timeline)</li>
+                    <li>Risk management checklist: "5 things to monitor during your rotation"</li>
+                    <li>FAQ: "Why rotate? What about USD? What are the risks?" (customer concerns)</li>
+                </ul>
+                
+                <div class="section-subtitle">Pillar 5: Risk Transparency</div>
+                <p><strong>What to Communicate:</strong> Interest rate risk, credit risk, liquidity risk, currency risk. Don't hide risks—frame them as manageable through diversification and monitoring.</p>
+                <p><strong>Content Formats:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Risk dashboard: "How protected are you?" (visual risk assessment)</li>
+                    <li>Scenario planning: "What if rates rise? What if spreads widen?"</li>
+                    <li>Insurance communication: Explain how diversification = natural hedging</li>
+                </ul>
+                
+                <div class="section-subtitle">Pillar 6: Performance Expectations</div>
+                <p><strong>What to Communicate:</strong> 12-month fair value outlook. Expected returns: MGS 5–7Y (5.5–6.5%), Sukuk (6.0–6.8%), Corporate bonds (6.2–7.0%). Frame as attractive relative to cash (3.25%) and USD credit (4.5%).</p>
+                <p><strong>Content Formats:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Expectations setting document: "What you can realistically expect over the next 12 months"</li>
+                    <li>Comparison charts: MGS vs. other savings options</li>
+                    <li>Quarterly tracker: "How are we tracking vs. expectations?" (ongoing)</li>
+                </ul>
+            </div>
+            
+            <!-- Messaging by Channel -->
+            <div class="section">
+                <h2 class="section-title">Messaging Architecture by Customer Touchpoint</h2>
+                
+                <div style="margin: 30px 0;">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Touchpoint</th>
+                                <th>Messaging Approach</th>
+                                <th>Call-to-Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>CRM Summary Page (Teaser)</strong></td>
+                                <td>1-line headline + 3 key facts. Focus: Urgency + clarity. Example: "Rate cuts favor duration extension. MGS & Sukuk 5–7Y now attractive."</td>
+                                <td>Click to read detailed article</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Detailed Article (Full Story)</strong></td>
+                                <td>2,500+ words. All audience segments, all content pillars. Balance depth with accessibility. Use sections, tables, visuals.</td>
+                                <td>Contact your RM / Schedule consultation</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Email Campaign</strong></td>
+                                <td>Segment-specific. Wealth customers: focus safety. Premier: focus returns. Keep email to 200 words; link to full content.</td>
+                                <td>Learn more / Book RM call</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Webinar / Live Event</strong></td>
+                                <td>CIO presents thesis (15 min). RM team explains portfolio mechanics (10 min). Q&A. Use visuals, real-time polling.</td>
+                                <td>Register / Attend live / Book 1:1 follow-up</td>
+                            </tr>
+                            <tr>
+                                <td><strong>RM Advisor Resources</strong></td>
+                                <td>1-page talking points. Market charts (downloadable). ROI calculator. Conversation flow: "What's your current duration?" → "Here's why extend…" → "Here's how…"</td>
+                                <td>Internal: Download & use in client conversations</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Social/Thought Leadership</strong></td>
+                                <td>LinkedIn: CIO's insights. Twitter: Market data point. Articles: Deeper analysis. Instagram (if relevant): Visual explainers on bonds.</td>
+                                <td>Follow / Read full article / Engage in comments</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Key Messaging Dos and Donts -->
+            <div class="section">
+                <h2 class="section-title">Key Messaging Guidelines</h2>
+                
+                <div class="key-takeaways">
+                    <h3>DO Focus On</h3>
+                    <ul>
+                        <li><strong>Local Value:</strong> "Malaysian assets for Malaysian customers"—tie MGS/Sukuk to MYR strength and regional stability</li>
+                        <li><strong>Time Sensitivity:</strong> "Rate cuts are coming—now is the window to extend duration"</li>
+                        <li><strong>Simplicity:</strong> "5–7Y is the sweet spot" (easy to remember, easy to explain)</li>
+                        <li><strong>Risk Awareness:</strong> Acknowledge rates could rise, spreads could widen, but position as manageable</li>
+                        <li><strong>RM Enablement:</strong> Give advisors the tools, talking points, and confidence to drive conversations</li>
+                    </ul>
+                </div>
+                
+                <div class="key-takeaways" style="background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%); border-left-color: #ef4444;">
+                    <h3 style="color: #991b1b;">DON'T Do This</h3>
+                    <ul>
+                        <li><strong>No rate predictions:</strong> Don't say "rates will fall to X%"—say "our view is rates will moderate"</li>
+                        <li><strong>No past-performance guarantees:</strong> Don't imply historical returns will repeat</li>
+                        <li><strong>No complexity:</strong> Avoid jargon like "convexity," "basis point volatility," "rolldown curve" unless audience is sophisticated</li>
+                        <li><strong>No bashing USD:</strong> Say "rotate from USD short-duration" not "USD is bad"</li>
+                        <li><strong>No pressure sales language:</strong> Use "explore," "consider," "may be suitable" not "must act now"</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Implementation Calendar -->
+            <div class="section">
+                <h2 class="section-title">Suggested Content Calendar (Next 90 Days)</h2>
+                
+                <div style="margin: 30px 0;">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Week</th>
+                                <th>Content to Deliver</th>
+                                <th>Audience</th>
+                                <th>Owner</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Week 1</strong></td>
+                                <td>CRM teaser + detailed article + email campaign (segment 1: conservative)</td>
+                                <td>Wealth Banking (55+)</td>
+                                <td>Content Team</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Week 2</strong></td>
+                                <td>Fact sheets (MGS, Sukuk) + RM talking points + advisor guide</td>
+                                <td>RM Team (internal enablement)</td>
+                                <td>Strategy + Content</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Week 3</strong></td>
+                                <td>Email campaign (segment 2: growth-focused) + video explainer + interactive tool</td>
+                                <td>Premier Customers (35–55)</td>
+                                <td>Content + Video Team</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Week 4</strong></td>
+                                <td>Islamic wealth content (Sukuk benefits) + email segment 3</td>
+                                <td>Islamic Banking customers</td>
+                                <td>Islamic Product + Content</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Week 5–6</strong></td>
+                                <td>Live webinar (CIO presentation + Q&A) + social media campaign</td>
+                                <td>All segments</td>
+                                <td>Events + Social</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Week 7–8</strong></td>
+                                <td>RM 1:1 outreach + portfolio review offers (based on CRM data)</td>
+                                <td>High-priority customers</td>
+                                <td>RM Team</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Week 9–12</strong></td>
+                                <td>Quarterly check-ins + performance trackers + thought leadership articles</td>
+                                <td>All segments</td>
+                                <td>Content + Analytics</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Success Metrics -->
+            <div class="section">
+                <h2 class="section-title">Success Metrics to Track</h2>
+                
+                <p><strong>Engagement Metrics:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>CRM alert click-through rate (target: >15%)</li>
+                    <li>Article read time + scroll depth (target: avg 3+ min, 70%+ scroll)</li>
+                    <li>Email open rates by segment (target: >25%)</li>
+                    <li>Webinar attendance rate (target: 20% of Wealth Banking base)</li>
+                    <li>RM resource downloads (target: 80% of advisors download talking points)</li>
+                </ul>
+                
+                <p><strong>Conversion Metrics:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Portfolio review requests triggered by content (track source: email/CRM/webinar)</li>
+                    <li>Customers rotating to MGS/Sukuk ($ amount, # of accounts)</li>
+                    <li>Average allocation shift (baseline: USD 40% → target: USD 10%, MGS/Sukuk 60%+)</li>
+                    <li>RM conversation quality (track if customers mention "rate cuts," "5–7Y," "duration")</li>
+                </ul>
+                
+                <p><strong>Brand Metrics:</strong></p>
+                <ul style="margin-left: 25px; margin-bottom: 20px;">
+                    <li>Customer perception: "Maybank is my trusted fixed income advisor" (survey post-campaign)</li>
+                    <li>RM confidence: "I'm equipped to explain this strategy" (internal feedback)</li>
+                    <li>Market share: Relative growth in MGS/Sukuk assets under Maybank management</li>
+                </ul>
+            </div>
+            
+            <!-- Closing -->
+            <div class="section">
+                <h2 class="section-title">Content Strategist Action Items</h2>
+                
+                <div class="highlight-box">
+                    <p><strong>1. Confirm audience priority:</strong> Which segments (conservative, growth, Islamic, currency-conscious) should you emphasize in phase 1?</p>
+                    <p><strong>2. Design content calendar:</strong> Map out 90-day content rollout—which channel first?</p>
+                    <p><strong>3. Create content briefs:</strong> For each pillar (market context, asset benefits, duration strategy, rotation, risk, performance), prepare 1-page brief for content creators</p>
+                    <p><strong>4. Develop RM toolkit:</strong> 1-pager talking points, market slides, ROI calculator for advisors</p>
+                    <p><strong>5. Set up tracking:</strong> Define dashboards to monitor engagement, conversion, and customer movement</p>
+                    <p><strong>6. Coordinate with teams:</strong> Align with RM leadership, Email Marketing, Digital, Video, Events on timeline and messaging</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>Internal Document:</strong> This content strategy brief is for Maybank Content Strategy team use. It translates the CIO House View (investment thesis) into customer communication strategy across segments, channels, and timeframes. All content produced should adhere to Maybank compliance, regulatory guidelines, and brand standards.</p>
+            <p style="margin-top: 20px; font-style: italic;">Prepared for: Content Strategy Team | Wealth Banking & Premier Services | June 2026</p>
+        </div>
+    </div>
+</body>
+</html>
